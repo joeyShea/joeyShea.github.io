@@ -89,8 +89,7 @@ const projects: Project[] = [
     id: "cue",
     title: "Cue",
     category: "AI & Agents",
-    featured: true,
-    status: "live",
+    status: "building",
     timeframe: "2025 – Present",
     role: "Solo project",
     tagline:
@@ -129,7 +128,8 @@ const projects: Project[] = [
     id: "travela",
     title: "Travela",
     category: "Full-Stack",
-    status: "shipped",
+    featured: true,
+    status: "live",
     timeframe: "2026",
     role: "Hackathon team",
     tagline:
@@ -139,7 +139,10 @@ const projects: Project[] = [
       "Runs on AWS with RDS for data, S3 for media, and containers hosted in ECR.",
     ],
     tech: ["Next.js", "TypeScript", "AWS RDS", "S3", "ECR"],
-    links: [{ label: "View code", href: "https://github.com/joeyShea/travel-map", kind: "code" }],
+    links: [
+      { label: "Open Travela", href: "https://travel-map-nine.vercel.app/", kind: "live" },
+      { label: "View code", href: "https://github.com/joeyShea/travel-map", kind: "code" },
+    ],
     images: ["/project_images/travela2.webp", "/project_images/travela1.webp"],
   },
   {
